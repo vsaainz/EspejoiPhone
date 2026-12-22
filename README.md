@@ -2,6 +2,10 @@
 
 Recibe en el **PC con Windows** la **Duplicación de pantalla (AirPlay)** del iPhone, en una ventana con forma de iPhone, y la enciendes/apagas desde un lanzador. Incluye un botón de **Ajustes** para activar o desactivar la regla del cortafuegos sin pelearte con la configuración de Windows.
 
+![El Espejo del iPhone en marcha sobre Windows](docs/img/espejo-iphone.jpg)
+
+> El iPhone duplicado en una ventana con forma de iPhone, encima del escritorio de Windows.
+
 Por debajo usa [**UxPlay**](https://github.com/FDH2/UxPlay) (receptor AirPlay de código abierto); este repositorio es la **envoltura** que lo arranca, lo para, lo gestiona y lo integra en un panel de apps.
 
 ---
